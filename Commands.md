@@ -2,5 +2,5 @@
 
 |  Name  |  Description  |
 |--------|---------------|
-| Ping   |  Tells you bot API Lantency             |
+| Ping   |  Tells you bot API Lantency             | About  |  Tells you about general information
 |        |               |
