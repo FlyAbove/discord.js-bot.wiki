@@ -1,4 +1,4 @@
-Welcome to the discord.js-bot wiki!
+Welcome to the discord.js-bot FAQ
 
 # ❔ FAQ
 * Exactly when did this project started?
