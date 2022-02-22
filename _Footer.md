@@ -1,1 +1,1 @@
-Made with ❤️ on JavaScript
+Made with ❤️ using JavaScript
