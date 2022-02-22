@@ -1,4 +1,4 @@
-📜 ## Welcome to discord.js-bot Documentation 
+# 📜 Welcome to discord.js-bot Documentation 
 
 Copyright © 2021-2022 
 
