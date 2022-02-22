@@ -16,7 +16,7 @@ There are several ways you can support this project better.
 
 • Creating [pull requests](https://github.com/FlyAbove/discord.js-bot/pulls) containing new and better code for the bot.
 
-• Pointing out loop holes in the bot creating an [issue](https://github.com/FlyAbove/discord.js-bot/issues).
+• Pointing out loop holes in the bot by creating an [issue](https://github.com/FlyAbove/discord.js-bot/issues).
 
 • Suggesting new commands and new features this project should contain.
 
